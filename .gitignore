@@ -1,0 +1,33 @@
+# Nix
+result
+result-*
+.direnv/
+
+# Rust
+target/
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (we don't have any, but just in case)
+*.key
+*.pem
+secrets/
+.env
+
+# Snap (lol)
+*.snap

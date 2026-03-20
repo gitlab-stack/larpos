@@ -1,0 +1,132 @@
+// LarpOS Fastfetch Configuration
+// The most important system information display
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "small",
+        "padding": {
+            "top": 1,
+            "left": 2,
+            "right": 2
+        }
+    },
+    "display": {
+        "separator": " → ",
+        "color": {
+            "keys": "magenta",
+            "title": "blue"
+        }
+    },
+    "modules": [
+        {
+            "type": "custom",
+            "format": "┌──────────────── LarpOS System Info ────────────────┐"
+        },
+        {
+            "type": "title",
+            "key": "  User"
+        },
+        {
+            "type": "os",
+            "key": "  OS",
+            "format": "LarpOS (NixOS-based) - Maximum Bloat Edition"
+        },
+        {
+            "type": "kernel",
+            "key": "  Kernel"
+        },
+        {
+            "type": "uptime",
+            "key": "  Uptime"
+        },
+        {
+            "type": "packages",
+            "key": "  Packages"
+        },
+        {
+            "type": "shell",
+            "key": "  Shell"
+        },
+        {
+            "type": "wm",
+            "key": "  WM"
+        },
+        {
+            "type": "terminal",
+            "key": "  Terminal"
+        },
+        {
+            "type": "cpu",
+            "key": "  CPU"
+        },
+        {
+            "type": "gpu",
+            "key": "  GPU"
+        },
+        {
+            "type": "memory",
+            "key": "  Memory"
+        },
+        {
+            "type": "disk",
+            "key": "  Disk (/)"
+        },
+        {
+            "type": "custom",
+            "format": "├────────────── LarpOS Vital Signs ──────────────────┤"
+        },
+        {
+            "type": "custom",
+            "key": "  Browsers",
+            "format": "15+ (Opera GX, Brave, Edge, Firefox, Chrome...)"
+        },
+        {
+            "type": "custom",
+            "key": "  VSCode Exts",
+            "format": "500+ (and counting)"
+        },
+        {
+            "type": "custom",
+            "key": "  Default Python",
+            "format": "2.7.18 (as God intended)"
+        },
+        {
+            "type": "custom",
+            "key": "  Pkg Managers",
+            "format": "4 (Nix, Snap, Flatpak, AppImage)"
+        },
+        {
+            "type": "custom",
+            "key": "  VPNs Active",
+            "format": "3 (WireGuard, Tailscale, Tor)"
+        },
+        {
+            "type": "custom",
+            "key": "  Init Systems",
+            "format": "2 (systemd + s6)"
+        },
+        {
+            "type": "custom",
+            "key": "  Rust Rewrites",
+            "format": "30+ coreutils replaced"
+        },
+        {
+            "type": "custom",
+            "key": "  Bloat Level",
+            "format": "██████████ MAXIMUM"
+        },
+        {
+            "type": "custom",
+            "key": "  Ads Today",
+            "format": "Check /tmp/larpos-ad-count"
+        },
+        {
+            "type": "custom",
+            "format": "└────────────────────────────────────────────────────┘"
+        },
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}
